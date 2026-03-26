@@ -1,6 +1,7 @@
 # Découverte GIT
 
 ![logo png](images/fme_lizard_upscaled.png)
+
 Prise en main de GIT.
 
 ## Démonstration
@@ -29,3 +30,37 @@ On fait des modifs et on ajoute un fichier tree.md
 On commit le tout
 
 On revient sur la branche main et on merge
+
+
+## Ajouter une clé SSH
+
+Vérifier si tu as déjà une clé SSH
+```bash
+ls ~/.ssh
+```
+
+Générer une clé SSH
+```bash
+ssh-keygen -t ed25519 -C "ton_email@example.com"
+```
+
+Ajouter la clé à l’agent SSH
+```bash
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+```
+
+Ajouter la clé à GitHub
+```bash
+cat ~/.ssh/id_ed25519.pub
+```
+
+Tester la connexion SSH
+```bash
+ssh -T git@github.com
+```
+
+Vérifier ton remote Git
+```bash
+git remote -v
+```
