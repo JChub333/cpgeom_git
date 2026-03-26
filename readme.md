@@ -1,6 +1,6 @@
 # Découverte GIT
 
-![logo png](images/fme_lizard.png)
+![logo png](images/fme_lizard_upscaled.png)
 Prise en main de GIT.
 
 ## Démonstration
@@ -17,3 +17,15 @@ cd 00-git-local
 ```bash
 touch readme.md
 ```
+
+## Les branches
+
+On crée une branche idego
+
+On va dessus
+
+On fait des modifs et on ajoute un fichier tree.md
+
+On commit le tout
+
+On revient sur la branche main et on merge
