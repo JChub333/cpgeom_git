@@ -1,6 +1,6 @@
 # Découverte GIT
 
-![logo png](images/fme_lizard.jpg)
+![logo png](images/fme_lizard.png)
 Prise en main de GIT.
 
 ## Démonstration
