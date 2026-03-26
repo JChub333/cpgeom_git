@@ -1,8 +1,9 @@
 # Découverte GIT
-
-![logo png](images/fme_lizard_upscaled.png)
+![logo png](images/GitHub_revisite.png)
 
 Prise en main de GIT.
+
+![logo png](images/fme_lizard_upscaled.png)
 
 ## Démonstration
 
